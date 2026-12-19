@@ -352,6 +352,7 @@ class MixerTypeWING(MixerTypeBase):
                     "num_channel": 1,
                 },
                 "output": "/chsend/{num_channel}/{num_bus}/mix_fader",
+                "write_transform": "fader_to_db",
                 "data_index": 1,
                 "secondary_output": {
                     "_db": {
